@@ -12,3 +12,5 @@ These config options control the speed. Please change these to your preferred va
 A link to the community discord can be found here:
 
 https://discord.gg/hzMK4JyP6r
+
+As of 11/28/2026 We will no longer accept AI code for any commits for stability and quality assurance reasons
